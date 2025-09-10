@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Car</title>
+  <link rel="stylesheet" href="booknow.css">
+</head>
+<body>
+  <div class="booking-form">
+    <h2>Book Your Car</h2>
+    <form method="POST" action="booknow.php">
+  <label for="name">Full Name:</label>
+  <input type="text" name="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" name="email" required>
+
+  <label for="car">Select Car:</label>
+  <select name="car" required>
+    <option value="">-- Choose a Car --</option>
+    <option>BMW X5</option>
+    <option>Audi A6</option>
+    <option>Mercedes GLA</option>
+    <option>Tesla Model S</option>
+  </select>
+
+  <label for="date">Booking Date:</label>
+  <input type="date" name="date" required>
+
+  <button type="submit">Confirm Booking</button>
+</form>
+
+  </div>
+</body>
+</html>
